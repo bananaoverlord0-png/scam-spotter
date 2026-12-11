@@ -1,0 +1,61 @@
+export type ScamEntry = {
+  id: number;
+  name: string;
+  category: "real" | "pop";
+  summary: string;
+  status: "Confirmed" | "Alleged" | "Hoax/Myth" | "Historical";
+  year?: string;
+};
+
+export const scams: ScamEntry[] = [
+  { id: 1, name: "Charles Ponzi", category: "real", summary: "Promised 50% returns in 45 days via postal coupons. Paid early investors with new money. Took in ~$15–20M before collapse in 1920.", status: "Confirmed", year: "1920" },
+  { id: 2, name: "Bernie Madoff", category: "real", summary: "Largest Ponzi scheme in history. Fictitious statements totaling tens of billions. Sentenced to 150 years.", status: "Confirmed", year: "2008" },
+  { id: 3, name: "Enron", category: "real", summary: "Accounting fraud and hidden liabilities led to 2001 collapse. One of America’s biggest corporate scandals.", status: "Confirmed", year: "2001" },
+  { id: 4, name: "Theranos", category: "real", summary: "Claimed revolutionary blood testing. Technology failed. Elizabeth Holmes convicted of investor fraud.", status: "Confirmed", year: "2015–2022" },
+  { id: 5, name: "Fyre Festival", category: "real", summary: "Luxury Bahamas festival that delivered chaos. Billy McFarland convicted of wire fraud.", status: "Confirmed", year: "2017" },
+  { id: 6, name: "OneCoin", category: "real", summary: "Fake cryptocurrency. No blockchain. $4B+ fraud. Key figures convicted.", status: "Confirmed", year: "2014–2019" },
+  { id: 7, name: "Lou Pearlman", category: "real", summary: "Boy-band manager ran $300M+ Ponzi via fake airline and savings programs. Sentenced to 25 years.", status: "Confirmed", year: "1980s–2007" },
+  { id: 8, name: "McDonald’s Monopoly Fraud", category: "real", summary: "Insider diverted winning pieces for years, >$24M. 50+ people convicted.", status: "Confirmed", year: "1989–2001" },
+  { id: 9, name: "Victor Lustig", category: "real", summary: "Sold the Eiffel Tower as scrap metal more than once in the 1920s.", status: "Confirmed", year: "1920s" },
+  { id: 10, name: "Anna Delvey (Anna Sorokin)", category: "real", summary: "Posed as German heiress. Convicted on multiple larceny and theft counts.", status: "Confirmed", year: "2016–2019" },
+  { id: 11, name: "Jordan Belfort", category: "real", summary: "Aggressive sales and penny-stock manipulation at Stratton Oakmont. Inspired The Wolf of Wall Street.", status: "Confirmed", year: "1990s" },
+  { id: 12, name: "Bre-X", category: "real", summary: "Massive Indonesian gold deposit claim based on salted samples. Market cap peaked ~CAD $6B before collapse.", status: "Confirmed", year: "1997" },
+  { id: 13, name: "Salad Oil Swindle", category: "real", summary: "Water under thin oil layer + forged receipts secured ~$180M in loans.", status: "Confirmed", year: "1963" },
+  { id: 14, name: "Great Diamond Hoax", category: "real", summary: "1872 Colorado diamond field was planted stones.", status: "Confirmed", year: "1872" },
+  { id: 15, name: "Piltdown Man", category: "real", summary: "Fossil presented as missing link; later exposed as deliberate forgery.", status: "Confirmed", year: "1912" },
+  { id: 16, name: "Cardiff Giant", category: "real", summary: "Supposedly petrified giant was a deliberately buried carved statue.", status: "Confirmed", year: "1869" },
+  { id: 17, name: "Confidence Tricks", category: "real", summary: "Classic cons that rely on psychology and getting the victim to decide themselves.", status: "Confirmed" },
+  { id: 18, name: "Nigerian 419 Scams", category: "real", summary: "Advance-fee fraud using urgency, authority, and fake inheritance emails.", status: "Confirmed" },
+  { id: 19, name: "Crypto Rug Pulls", category: "real", summary: "Projects attract buyers with hype, then insiders disappear with the funds.", status: "Confirmed" },
+  { id: 20, name: "Fake Investment Gurus", category: "real", summary: "Staged wealth (rented cars, testimonials) used to sell courses and memberships.", status: "Confirmed" },
+  { id: 21, name: "Boiler Rooms", category: "real", summary: "Aggressive phone sales of worthless securities before victims can investigate.", status: "Confirmed" },
+  { id: 22, name: "Fake Lottery Scams", category: "real", summary: "Victims told they won a lottery they never entered, then fees are demanded.", status: "Confirmed" },
+  { id: 23, name: "Counterfeit Luxury", category: "real", summary: "High-quality fakes sold through channels that look legitimate.", status: "Confirmed" },
+  { id: 24, name: "Fake Charities", category: "real", summary: "Exploit disasters and emergencies with unverified donation drives.", status: "Confirmed" },
+  { id: 25, name: "Fake Job Offers", category: "real", summary: "Applicants tricked into sending money, identity documents, or banking info.", status: "Confirmed" },
+  { id: 26, name: "Paul Is Dead", category: "pop", summary: "Rumor that Paul McCartney died and was replaced. No evidence; pure clue-hunting.", status: "Hoax/Myth", year: "1960s" },
+  { id: 27, name: "Blair Witch Project", category: "pop", summary: "Marketing presented fiction as found footage of missing filmmakers.", status: "Hoax/Myth", year: "1999" },
+  { id: 28, name: "War of the Worlds", category: "pop", summary: "1938 radio drama used realistic news-bulletin style. Panic was later exaggerated.", status: "Hoax/Myth", year: "1938" },
+  { id: 29, name: "Milli Vanilli", category: "pop", summary: "Duo won a Grammy; later revealed they did not perform the vocals. Grammy revoked.", status: "Confirmed", year: "1990" },
+  { id: 30, name: "Drake Curse", category: "pop", summary: "Fans noticed Drake’s support sometimes preceded sporting losses. Viral meme, not proven.", status: "Hoax/Myth" },
+  { id: 31, name: "Avril Lavigne Clone Theory", category: "pop", summary: "Internet rumor that Avril was replaced by a double. No credible proof.", status: "Hoax/Myth" },
+  { id: 32, name: "Dark Side of Oz", category: "pop", summary: "Apparent sync between Pink Floyd and The Wizard of Oz. No evidence of intent.", status: "Hoax/Myth" },
+  { id: 33, name: "Disney Cryonics Myth", category: "pop", summary: "Rumor that Walt Disney was cryogenically frozen. He was cremated.", status: "Hoax/Myth" },
+  { id: 34, name: "27 Club", category: "pop", summary: "Musicians dying at 27 inspired a supposed curse. No supernatural evidence.", status: "Hoax/Myth" },
+  { id: 35, name: "Celebrity Clone Theories", category: "pop", summary: "Claims that stars have been replaced by clones. Aging and styling presented as evidence.", status: "Hoax/Myth" },
+  { id: 36, name: "Kubrick Moon-Landing Theory", category: "pop", summary: "Conspiracy that Stanley Kubrick helped fake Apollo footage. No credible evidence.", status: "Hoax/Myth" },
+  { id: 37, name: "Backmasking Panic", category: "pop", summary: "Claims of hidden satanic messages in reversed rock records. Mostly ambiguous sounds.", status: "Hoax/Myth" },
+  { id: 38, name: "Celebrity Death Hoaxes", category: "pop", summary: "Fake death reports spread rapidly on social media before facts are checked.", status: "Hoax/Myth" },
+  { id: 39, name: "Fake Celebrity Interviews", category: "pop", summary: "Fabricated quotes and screenshots attributed to famous people.", status: "Hoax/Myth" },
+  { id: 40, name: "Fake Endorsements", category: "pop", summary: "Celebrity names and images used to promote products. AI makes them harder to spot.", status: "Hoax/Myth" },
+  { id: 41, name: "Hollywood Blacklist", category: "pop", summary: "Cold War investigations and blacklisting of Hollywood figures. Real history, not a scam.", status: "Historical", year: "1950s" },
+  { id: 42, name: "Cursed Films", category: "pop", summary: "Films like The Exorcist gained reputations for strange accidents. Mostly coincidence.", status: "Hoax/Myth" },
+  { id: 43, name: "Joker Curse Myth", category: "pop", summary: "Heath Ledger’s death intensified claims of a Joker curse. No causal evidence.", status: "Hoax/Myth" },
+  { id: 44, name: "Beatles Clue Hunting", category: "pop", summary: "Fans searched for Paul-is-dead clues. Confirmation bias made ordinary details meaningful.", status: "Hoax/Myth" },
+  { id: 45, name: "Fake Documentaries", category: "pop", summary: "Entertainment projects imitate documentaries to make fiction feel authentic.", status: "Hoax/Myth" },
+  { id: 46, name: "Found-Footage Illusion", category: "pop", summary: "Horror films present fictional recordings as recovered evidence.", status: "Hoax/Myth" },
+  { id: 47, name: "Deepfake Celebrity Scams", category: "pop", summary: "Manipulated video and audio imitate famous people to promote fake investments.", status: "Hoax/Myth" },
+  { id: 48, name: "Fake Movie Trailers", category: "pop", summary: "Fan edits combine real footage into nonexistent movies that look official.", status: "Hoax/Myth" },
+  { id: 49, name: "Fake Leaked Stories", category: "pop", summary: "Supposed leaked messages and photos spread because they feel exclusive.", status: "Hoax/Myth" },
+  { id: 50, name: "The Celebrity Conspiracy Machine", category: "pop", summary: "Rumors start as jokes and grow through fan communities. Virality is not verification.", status: "Hoax/Myth" },
+];
